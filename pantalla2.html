@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo | Profesionales con Experiencia</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-screen="s2">
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="Conecta Empleo - Inicio">
+        <svg class="brand-icon" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect x="2" y="7" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" fill="none" stroke="currentColor" stroke-width="2"/>
+        </svg>
+        <span>Conecta Empleo</span>
+      </a>
+
+      <nav aria-label="Navegación principal por segmento">
+        <ul class="nav-list">
+          <li><a href="./index.html">Estudiantes (S1)</a></li>
+          <li><a href="./pantalla2.html" aria-current="page">Profesionales (S2)</a></li>
+          <li><a href="./pantalla3.html">Cambio de sector (S3)</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-secondary" id="btn-text-size" aria-pressed="false">
+          A+ Texto grande
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="container main-layout">
+    <section class="hero" aria-labelledby="titulo-s2">
+      <h1 id="titulo-s2">Compara ofertas, valida requisitos y controla tus postulaciones</h1>
+      <p class="subtitle">
+        Revisa condiciones salariales, verifica requisitos indispensables antes de postular y controla quién accede a tus documentos.
+      </p>
+
+      <form class="filter-form" id="form-privacidad-s2">
+        <fieldset>
+          <legend>Control de privacidad de tu perfil y documentos</legend>
+          <div class="form-grid">
+            <div class="field">
+              <label for="s2-visibilidad">¿Quién puede ver tu CV y certificados?</label>
+              <select id="s2-visibilidad" name="visibilidad">
+                <option value="solo-postuladas">Solo empresas a las que postulo</option>
+                <option value="verificadas">Empresas verificadas de mi sector</option>
+                <option value="oculto">Modo privado (nadie sin mi permiso)</option>
+              </select>
+            </div>
+            <div class="field field-action">
+              <button type="submit" class="btn-secondary">Guardar privacidad</button>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+
+    <div id="status-s2" class="status-banner" role="status" aria-live="polite"></div>
+
+    <div class="content-grid">
+      <div class="primary-column">
+        <section aria-labelledby="titulo-comparador-s2" class="block-section">
+          <h2 id="titulo-comparador-s2">Comparador de oportunidades laborales</h2>
+          <div class="table-wrap" role="region" aria-label="Tabla comparativa de vacantes" tabindex="0">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">Puesto y empresa</th>
+                  <th scope="col">Salario mensual</th>
+                  <th scope="col">Modalidad / Ubicación</th>
+                  <th scope="col">Crecimiento</th>
+                  <th scope="col">Requisitos indispensables</th>
+                  <th scope="col">Acción</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Líder Técnico Front-end</strong><br><span class="meta">FinanzApp</span></td>
+                  <td>S/ 7,500 – 8,500</td>
+                  <td>Remoto · Perú</td>
+                  <td>Línea de carrera + bono anual</td>
+                  <td>
+                    <span class="badge badge-ok">✔ Cumples 3/3</span>
+                  </td>
+                  <td>
+                    <button type="button" class="btn-accent btn-postular-s2" data-cumple="true" data-puesto="Líder Técnico Front-end">
+                      Postular
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Especialista de Producto</strong><br><span class="meta">Andes Salud</span></td>
+                  <td>S/ 6,800 – 7,600</td>
+                  <td>Híbrido · Lima</td>
+                  <td>Seguro EPS + capacitaciones</td>
+                  <td>
+                    <span class="badge badge-warn">⚠ Falta: Inglés C1</span>
+                  </td>
+                  <td>
+                    <button type="button" class="btn-secondary btn-postular-s2" data-cumple="false" data-puesto="Especialista de Producto">
+                      Revisar requisito
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section aria-labelledby="titulo-estado-s2" class="block-section">
+          <h2 id="titulo-estado-s2">Seguimiento transparente de tus postulaciones</h2>
+          <div class="cards-grid">
+            <article class="card">
+              <div class="card-top">
+                <span class="badge badge-ok">✔ Registrada correctamente</span>
+                <span class="meta">ID #CE-4092</span>
+              </div>
+              <h3>Arquitecto UX Senior · NovaBank</h3>
+              <ol class="stepper" aria-label="Progreso de postulación">
+                <li class="step-done">1. CV recibido (10/12)</li>
+                <li class="step-done">2. En revisión técnica</li>
+                <li class="step-current" aria-current="step">3. Entrevista agendada (15/12)</li>
+                <li>4. Decisión final</li>
+              </ol>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <aside class="ai-panel" aria-labelledby="titulo-ia-s2">
+        <div class="ai-header">
+          <h2 id="titulo-ia-s2">Comparador IA de Compatibilidad</h2>
+          <span class="badge badge-ai">Simulación de IA</span>
+        </div>
+        <p class="ai-note">Calcula afinidad según tus prioridades reales y alerta requisitos excluyentes antes de postular.</p>
+
+        <div class="ai-controls-top">
+          <label class="toggle-label">
+            <input type="checkbox" id="ia-toggle-s2" checked>
+            <span>Activar asistencia IA</span>
+          </label>
+        </div>
+
+        <div id="ia-body-s2" class="ai-body">
+          <form id="ia-prefs-s2" class="ai-form">
+            <fieldset>
+              <legend>Editar prioridad de comparación</legend>
+              <label for="ia-prioridad-s2">Criterio principal</label>
+              <select id="ia-prioridad-s2">
+                <option value="salario">Mejor remuneración</option>
+                <option value="remoto">Modalidad 100% remota</option>
+                <option value="crecimiento">Beneficios y crecimiento</option>
+              </select>
+              <button type="submit" class="btn-secondary">Recalcular orden</button>
+            </fieldset>
+          </form>
+
+          <div class="ai-suggestion" id="ia-sugerencia-s2">
+            <h3>Mejor opción (94% afinidad): Líder Técnico Front-end</h3>
+            <p>Cumples el 100% de requisitos indispensables y supera tu rango salarial esperado en 12%.</p>
+          </div>
+
+          <div class="ai-explain" id="ia-explicacion-s2" hidden>
+            <strong>¿Por qué ves esto?</strong> Ponderamos tu prioridad elegida (50%), cumplimiento de requisitos obligatorios (30%) y modalidad (20%).
+          </div>
+
+          <div class="ai-actions">
+            <button type="button" class="btn-accent" id="ia-aceptar-s2">Aceptar prioridad</button>
+            <button type="button" class="btn-secondary" id="ia-rechazar-s2">Descartar sugerencia</button>
+            <button type="button" class="btn-secondary" id="ia-explicar-s2" aria-expanded="false">Explicar por qué</button>
+            <button type="button" class="btn-secondary" id="ia-deshacer-s2" disabled>Deshacer</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Conecta Empleo · Privacidad verificada y seguimiento en tiempo real</p>
+      <ul class="footer-links">
+        <li><a href="./index.html">Estudiantes</a></li>
+        <li><a href="./pantalla2.html">Profesionales</a></li>
+        <li><a href="./pantalla3.html">Cambio de sector</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo | Estudiantes y Recién Egresados</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-screen="s1">
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="Conecta Empleo - Inicio">
+        <svg class="brand-icon" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect x="2" y="7" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" fill="none" stroke="currentColor" stroke-width="2"/>
+        </svg>
+        <span>Conecta Empleo</span>
+      </a>
+
+      <nav aria-label="Navegación principal por segmento">
+        <ul class="nav-list">
+          <li><a href="./index.html" aria-current="page">Estudiantes (S1)</a></li>
+          <li><a href="./pantalla2.html">Profesionales (S2)</a></li>
+          <li><a href="./pantalla3.html">Cambio de sector (S3)</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-secondary" id="btn-text-size" aria-pressed="false">
+          A+ Texto grande
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="container main-layout">
+    <section class="hero" aria-labelledby="titulo-s1">
+      <h1 id="titulo-s1">Impulsa tu primer empleo y fortalece tus competencias</h1>
+      <p class="subtitle">
+        Encuentra prácticas, vacantes junior y cursos sin jerga confusa. Tu perfil precargado evita llenar formularios repetitivos.
+      </p>
+
+      <form class="filter-form" id="form-filtro-s1" novalidate>
+        <fieldset>
+          <legend>Buscar oportunidades y capacitaciones</legend>
+          <div class="form-grid">
+            <div class="field">
+              <label for="s1-busqueda">Palabra clave o puesto</label>
+              <input type="search" id="s1-busqueda" name="busqueda" placeholder="Ej. Analista junior, Soporte, UX">
+            </div>
+            <div class="field">
+              <label for="s1-tipo">Tipo de oportunidad</label>
+              <select id="s1-tipo" name="tipo">
+                <option value="todos">Todos</option>
+                <option value="practica">Prácticas</option>
+                <option value="capacitacion">Capacitación</option>
+                <option value="mentoria">Mentoría</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="s1-modalidad">Modalidad</label>
+              <select id="s1-modalidad" name="modalidad">
+                <option value="todas">Todas</option>
+                <option value="remoto">Remoto</option>
+                <option value="hibrido">Híbrido</option>
+              </select>
+            </div>
+            <div class="field field-action">
+              <button type="submit" class="btn-accent">Filtrar resultados</button>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+
+    <div id="status-s1" class="status-banner" role="status" aria-live="polite"></div>
+
+    <div class="content-grid">
+      <section aria-labelledby="titulo-oportunidades-s1">
+        <div class="section-header">
+          <h2 id="titulo-oportunidades-s1">Oportunidades recomendadas y alertas de cierre</h2>
+          <span class="badge badge-info">Perfil precargado: 100% listo</span>
+        </div>
+
+        <div class="cards-grid" id="lista-s1">
+          <article class="card" data-tipo="practica" data-modalidad="hibrido" data-titulo="Practicante de Desarrollo Web">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true">💻</span>
+              <span class="badge badge-warn">⏰ Cierra en 3 días</span>
+            </div>
+            <h3>Practicante de Desarrollo Web</h3>
+            <p class="meta">TechSur · Híbrido · S/ 1,300</p>
+            <p>Requisitos verificados: HTML/CSS básico y disponibilidad de 30h/semana.</p>
+            <details class="glossary">
+              <summary>¿Qué significa "metodología ágil" en esta oferta?</summary>
+              <p>Trabajar en entregas cortas semanales con reuniones breves de equipo para mejorar paso a paso.</p>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn-accent btn-postular-s1" data-id="vac-1">Postular con perfil guardado</button>
+              <button type="button" class="btn-secondary btn-guardar-s1" data-id="vac-1" aria-pressed="false">Guardar alerta</button>
+            </div>
+          </article>
+
+          <article class="card" data-tipo="capacitacion" data-modalidad="remoto" data-titulo="Certificación en Análisis de Datos">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true">📊</span>
+              <span class="badge badge-ok">✔ Sin costo · Certificado</span>
+            </div>
+            <h3>Certificación en Análisis de Datos</h3>
+            <p class="meta">Fundación Impulsa · Remoto · 4 semanas</p>
+            <p>Aprende hojas de cálculo avanzadas, SQL inicial y visualización para puestos junior.</p>
+            <details class="glossary">
+              <summary>¿Qué significa "SQL inicial"?</summary>
+              <p>Lenguaje básico para consultar y ordenar tablas de datos en una empresa.</p>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn-accent btn-postular-s1" data-id="vac-2">Inscribirme en 1 paso</button>
+              <button type="button" class="btn-secondary btn-guardar-s1" data-id="vac-2" aria-pressed="false">Guardar alerta</button>
+            </div>
+          </article>
+
+          <article class="card" data-tipo="mentoria" data-modalidad="remoto" data-titulo="Mentoría de CV y Primera Entrevista">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true">🤝</span>
+              <span class="badge badge-info">📅 Jueves 18:00</span>
+            </div>
+            <h3>Mentoría de CV y Primera Entrevista</h3>
+            <p class="meta">Red de Mentores · Remoto · Cupos abiertos</p>
+            <p>Sesión práctica de 45 minutos con especialistas de selección para revisar tu perfil.</p>
+            <details class="glossary">
+              <summary>¿Qué es un "portafolio junior"?</summary>
+              <p>Una muestra breve de 2 o 3 proyectos académicos o personales que demuestran lo que sabes hacer.</p>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn-accent btn-postular-s1" data-id="vac-3">Reservar cupo</button>
+              <button type="button" class="btn-secondary btn-guardar-s1" data-id="vac-3" aria-pressed="false">Guardar alerta</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <aside class="ai-panel" aria-labelledby="titulo-ia-s1">
+        <div class="ai-header">
+          <h2 id="titulo-ia-s1">Asistente de Brechas y Ruta Formativa</h2>
+          <span class="badge badge-ai">Simulación de IA</span>
+        </div>
+        <p class="ai-note">Sugerencia automatizada basada en tu perfil. Tú decides qué aceptar o modificar.</p>
+
+        <div class="ai-controls-top">
+          <label class="toggle-label">
+            <input type="checkbox" id="ia-toggle-s1" checked>
+            <span>Activar asistencia IA</span>
+          </label>
+        </div>
+
+        <div id="ia-body-s1" class="ai-body">
+          <form id="ia-prefs-s1" class="ai-form">
+            <fieldset>
+              <legend>Editar preferencias de la IA</legend>
+              <label for="ia-meta-s1">Área objetivo</label>
+              <select id="ia-meta-s1">
+                <option value="datos">Análisis de Datos Junior</option>
+                <option value="web">Desarrollo Front-end Junior</option>
+                <option value="ux">Diseño UX/UI Junior</option>
+              </select>
+              <button type="submit" class="btn-secondary">Actualizar criterios</button>
+            </fieldset>
+          </form>
+
+          <div class="ai-suggestion" id="ia-sugerencia-s1">
+            <h3>Brecha detectada: SQL y Excel intermedio</h3>
+            <p>El 78% de vacantes en <strong>Análisis de Datos Junior</strong> piden consultas básicas. Te sugerimos iniciar la certificación gratuita de 4 semanas.</p>
+          </div>
+
+          <div class="ai-explain" id="ia-explicacion-s1" hidden>
+            <strong>¿Por qué ves esto?</strong> Comparamos tus cursos registrados con 12 convocatorias activas del área seleccionada. No compartimos tus datos con empresas.
+          </div>
+
+          <div class="ai-actions">
+            <button type="button" class="btn-accent" id="ia-aceptar-s1">Aceptar ruta</button>
+            <button type="button" class="btn-secondary" id="ia-rechazar-s1">Rechazar</button>
+            <button type="button" class="btn-secondary" id="ia-explicar-s1" aria-expanded="false">Explicar por qué</button>
+            <button type="button" class="btn-secondary" id="ia-deshacer-s1" disabled>Deshacer</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Conecta Empleo · Plataforma accesible para el desarrollo profesional</p>
+      <ul class="footer-links">
+        <li><a href="./index.html">Estudiantes</a></li>
+        <li><a href="./pantalla2.html">Profesionales</a></li>
+        <li><a href="./pantalla3.html">Cambio de sector</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
